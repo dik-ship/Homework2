@@ -10,11 +10,11 @@ public class Main {
             //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
             // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
             System.out.println("i = " + i);
-            double dog = 8.0;
+            var dog = 8.0;
             System.out.println(dog);
-            double cat = 3.6;
+            var cat = 3.6;
             System.out.println(cat);
-            double paper = 763789;
+            var paper = 763789;
             System.out.println(paper);
             dog = dog + 4;
             System.out.println(dog);
@@ -29,14 +29,14 @@ public class Main {
             paper = paper - 7639;
             System.out.println(paper);
 
-            double friend = 19;
+            var friend = 19;
             System.out.println(friend);
             friend = friend + 2;
             System.out.println(friend);
             friend = friend / 7;
             System.out.println(friend);
 
-            double frog = 3.5;
+            var frog = 3.5;
             System.out.println(frog);
             frog = frog * 10;
             System.out.println(frog);
@@ -45,27 +45,27 @@ public class Main {
             frog = frog + 4;
             System.out.println(frog);
 
-            double mass1 = 78.2;
+            var mass1 = 78.2;
             System.out.println(mass1);
-            double mass2 = 82.7;
+            var mass2 = 82.7;
             System.out.println(mass2);
-            double totalMass = mass1 + mass2;
+            var totalMass = mass1 + mass2;
             System.out.println("общая масса = " + totalMass + " кг ");
-            double difference = mass2 - mass1;
+            var difference = mass2 - mass1;
             System.out.println("разница между массами бойцов = " + difference + " кг ");
             double remainder = mass2 % mass1;
             System.out.println("остаток от деления = " + remainder + " кг ");
 
-            double totalHours = 640;
+            var totalHours = 640;
             System.out.println(totalHours);
-            double hoursPerPerson = 8;
+            var hoursPerPerson = 8;
             System.out.println(hoursPerPerson);
-            double workers = totalHours / hoursPerPerson;
+            var workers = totalHours / hoursPerPerson;
             System.out.println("всего работников в компании - " + workers + " человек ");
-            double больше94 = 80 + 94;
-            System.out.println(больше94);
-            double человека174 = totalHours / больше94;
-            System.out.println(" Если в компании работает " + больше94 + " то всего " + человека174 + " часов работы может быть поделено между сотрудниками ");
+            var totalWorkers = workers + 94;
+            System.out.println(totalWorkers);
+            var timeForOne = totalHours / totalWorkers;
+            System.out.println("Если в компании работает " + totalWorkers + " то всего " + timeForOne + " часов работы может быть поделено между сотрудниками ");
         }
     }
 }
